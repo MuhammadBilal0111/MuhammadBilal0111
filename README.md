@@ -99,7 +99,7 @@ CGPA: 3.6/4.0
 ## Say hi 👋
 
 - 💼 [LinkedIn](https://linkedin.com/in/muhammad-bilal-9b6830273)
-- 🌐 [Portfolio](www.muhammadbilaltech.com)
+- 🌐 [Portfolio](https://www.muhammadbilaltech.com)
 - ✍️ [Medium](https://medium.com/@m.bilal0111)
 - 🐦 [@MBilal0111](https://x.com/MBilal0111)
 - 🐙 [GitHub](https://github.com/MuhammadBilal0111)
